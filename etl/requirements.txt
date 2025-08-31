@@ -1,0 +1,7 @@
+yfinance
+pandas
+pyarrow
+oracledb
+kafka-python
+fastparquet
+prometheus_client
